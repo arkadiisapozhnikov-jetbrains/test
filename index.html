@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>Calculator</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app" id="app">
+      <section class="calculator" aria-label="Calculator">
+        <div class="display" data-role="display">
+          <div class="display-secondary" data-role="secondary"></div>
+          <div class="display-main" data-role="expression" role="status" aria-live="polite">0</div>
+        </div>
+        <div class="keys">
+          <button type="button" class="key key-fn" data-key="clear" aria-label="Clear">AC</button>
+          <button type="button" class="key key-fn" data-key="backspace" aria-label="Backspace">⌫</button>
+          <button type="button" class="key key-fn" data-key="%" aria-label="Percent">%</button>
+          <button type="button" class="key key-op" data-key="/" aria-label="Divide">÷</button>
+
+          <button type="button" class="key key-fn" data-key="(" aria-label="Open parenthesis">(</button>
+          <button type="button" class="key key-fn" data-key=")" aria-label="Close parenthesis">)</button>
+          <button type="button" class="key key-fn" data-key="^" aria-label="Power">x<sup>y</sup></button>
+          <button type="button" class="key key-op" data-key="*" aria-label="Multiply">×</button>
+
+          <button type="button" class="key" data-key="7">7</button>
+          <button type="button" class="key" data-key="8">8</button>
+          <button type="button" class="key" data-key="9">9</button>
+          <button type="button" class="key key-op" data-key="-" aria-label="Minus">−</button>
+
+          <button type="button" class="key" data-key="4">4</button>
+          <button type="button" class="key" data-key="5">5</button>
+          <button type="button" class="key" data-key="6">6</button>
+          <button type="button" class="key key-op" data-key="+" aria-label="Plus">+</button>
+
+          <button type="button" class="key" data-key="1">1</button>
+          <button type="button" class="key" data-key="2">2</button>
+          <button type="button" class="key" data-key="3">3</button>
+          <button type="button" class="key key-equals" data-key="=" aria-label="Equals">=</button>
+
+          <button type="button" class="key key-zero" data-key="0">0</button>
+          <button type="button" class="key" data-key="." aria-label="Decimal point">.</button>
+        </div>
+      </section>
+
+      <aside class="history" aria-label="History">
+        <header class="history-header">
+          <h2>History</h2>
+          <button type="button" class="history-clear" data-action="clear-history" hidden>Clear</button>
+        </header>
+        <ol class="history-list" data-role="history"></ol>
+        <p class="history-empty" data-role="history-empty">No calculations yet</p>
+      </aside>
+    </main>
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
